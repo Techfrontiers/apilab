@@ -1,0 +1,16 @@
+name = "apilab"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Optional KV for first-run password setup + state sync (free tier).
+# Create: wrangler kv namespace create APILAB_KV  then uncomment:
+# [[kv_namespaces]]
+# binding = "KV"
+# id = "<namespace-id>"
+
+# Alternative to KV setup: wrangler secret put APP_PASSWORD_HASH
+# (value = sha256 hex of the password)
